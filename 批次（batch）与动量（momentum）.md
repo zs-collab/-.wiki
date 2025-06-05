@@ -52,20 +52,20 @@ Traning Loss有很多Local Minima，Loss都趋近于0
 	
 # Momentum
 ## 介紹
-有可能对抗一些Local Minima 和 Saddle Point	
-假设在物理世界，Error Surface是斜坡，参数是一颗球，把球从斜坡上滚下來，因为惯性够大且若动量够大，有可能不会卡在Local Minima和Saddle Point
-![屏幕截图 2025-06-05 105210](https://github.com/user-attachments/assets/9f2188e2-fd18-4a4a-9914-325be84a480d)
+有可能对抗一些Local Minima 和 Saddle Point  	
+假设在物理世界，Error Surface是斜坡，参数是一颗球，把球从斜坡上滚下來，因为惯性够大且若动量够大，有可能不会卡在Local Minima和Saddle Point  
+![屏幕截图 2025-06-05 105210](https://github.com/user-attachments/assets/9f2188e2-fd18-4a4a-9914-325be84a480d)  
 
-## 复习Vanilla Gradient Descent
-从Θ0开始，计算其Gradient Descent g0，往g0的反方向update参数，重复以上步骤
-![屏幕截图 2025-06-05 105300](https://github.com/user-attachments/assets/42c78423-f990-43cc-b529-fb876ea19c04)
+## 复习Vanilla Gradient Descent  
+从Θ0开始，计算其Gradient Descent g0，往g0的反方向update参数，重复以上步骤   
+![屏幕截图 2025-06-05 105300](https://github.com/user-attachments/assets/42c78423-f990-43cc-b529-fb876ea19c04)  
 
-## Gradient Descent + Momentum
-原本：往Gradient的反方向
-变成：往Gradient的反方向 + 前一步移动的方向
-![屏幕截图 2025-06-05 105633](https://github.com/user-attachments/assets/722945fb-77a3-466f-a8b8-b041ccb21f3a)
+## Gradient Descent + Momentum  
+原本：往Gradient的反方向  
+变成：往Gradient的反方向 + 前一步移动的方向  
+![屏幕截图 2025-06-05 105633](https://github.com/user-attachments/assets/722945fb-77a3-466f-a8b8-b041ccb21f3a)  
 
-## 可发现m可写成Gradient的weigted Sum	
-Momentum可解读成
-1.Gradient的反方向 + 前一步移动的方向
-2.考虑的Gradient是过去所有Gradient的总和
+## 可发现m可写成Gradient的weigted Sum	  
+Momentum可解读成  
+1.Gradient的反方向 + 前一步移动的方向  
+2.考虑的Gradient是过去所有Gradient的总和  
